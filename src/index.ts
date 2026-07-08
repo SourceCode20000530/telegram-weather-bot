@@ -1,0 +1,1 @@
+console.log("Weather Bot started");
